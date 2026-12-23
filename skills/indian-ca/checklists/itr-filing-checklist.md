@@ -23,6 +23,8 @@ Use with `references/income-tax-return-filing.md`. Work in this order; each step
 - [ ] Advance tax and self-assessment tax challans
 - [ ] Previous year's return and losses carried forward
 
+Topic references: `references/itr-capital-gains.md`, `references/itr-deductions-and-losses.md`, `references/itr-computation-and-interest.md`, `references/itr-foreign-assets.md`. For individuals with foreign assets, the public [ind-IT-fastds](https://github.com/apjha/ind-IT-fastds) tool can check past returns' Schedule FA and FAST-DS 2026 eligibility in the browser.
+
 ## 3. Reconcile
 
 - [ ] Salary per Form 16 vs AIS
@@ -35,7 +37,7 @@ Use with `references/income-tax-return-filing.md`. Work in this order; each step
 ## 4. Compute
 
 - [ ] Income under each head
-- [ ] Set-off and carry-forward of losses
+- [ ] Set-off and carry-forward of losses in the required order (same head, other heads, brought-forward, carry forward)
 - [ ] Deductions allowed under the chosen regime
 - [ ] Regime comparison: run `scripts/slab_tax.py` for both regimes on slab income; add special-rate income separately
 - [ ] Interest under sections 234A, 234B, 234C; late fee under section 234F if belated
@@ -43,7 +45,7 @@ Use with `references/income-tax-return-filing.md`. Work in this order; each step
 
 ## 5. Prepare the return
 
-- [ ] Choose the form (`references/income-tax-return-filing.md`)
+- [ ] Choose the form using the question order in `references/income-tax-return-filing.md`; check AIS and 26AS for entries that rule out ITR-1 first
 - [ ] Fill schedules, including Schedule AL (assets and liabilities) where income exceeds the limit, Schedule FA and FSI where relevant
 - [ ] Regime choice: Form 10-IEA for business cases opting out of the new regime (before the due date) `JUDGMENT:`
 - [ ] Form 67 filed before the return if claiming foreign tax credit

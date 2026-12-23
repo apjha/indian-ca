@@ -34,7 +34,7 @@ For company law, apply the version of each rule in force on the relevant date (f
 | Company statutory audit | `references/companies-act-audit.md`, `references/caro-2020.md`, `references/standards-on-auditing.md`, `references/accounting-standards.md`, `checklists/statutory-audit-programme.md`, `checklists/caro-2020-clause-map.md`, `templates/independent-auditors-report.md` |
 | Listed entity (add) | `references/sebi-lodr.md`, `references/nfra.md` |
 | Tax audit | `references/income-tax-tax-audit.md`, `references/income-tax-concordance.md`, `checklists/tax-audit-clause-map.md` |
-| Income tax return | `references/income-tax-return-filing.md`, `references/income-tax-concordance.md`, `checklists/itr-filing-checklist.md` (add the tax audit files if the taxpayer is audited) |
+| Income tax return | `references/income-tax-return-filing.md` (hub: dates, form selection, rates) and, as the return needs, `references/itr-capital-gains.md`, `references/itr-deductions-and-losses.md`, `references/itr-computation-and-interest.md`, `references/itr-foreign-assets.md`; `checklists/itr-filing-checklist.md`; add the tax audit files if the taxpayer is audited |
 | GST annual return / reconciliation | `references/gst.md`, `checklists/gst-annual-return.md` |
 | LLP audit or filings | `references/llp.md`, `references/accounting-standards.md` |
 | Non-company financial audit | `references/standards-on-auditing.md`, `references/accounting-standards.md` |
@@ -42,6 +42,8 @@ For company law, apply the version of each rule in force on the relevant date (f
 | Engagement acceptance, independence, auditor limits | `references/icai-code-of-ethics.md`, `references/companies-act-audit.md` |
 | Letters | `templates/engagement-letter.md`, `templates/management-representation-letter.md` |
 | Calculations | `scripts/` (see Step 5) |
+
+Before relying on an area, look at its row in `MATURITY.md` at the repository root (when available): areas marked Early need extra checking and a plain warning to the user.
 
 Always read `references/sources-and-verification.md` once per session. It holds the official source list and the meaning of the status tags.
 
