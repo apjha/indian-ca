@@ -19,8 +19,11 @@ As of 2026-12-23. Only mappings checked at least against a secondary source are 
 | Income from other sources | 56 | 92 | `[S 2026-12-23: ClearTax]` |
 | Return of income | 139 | 263 | `[S 2026-12-23: ClearTax]` |
 | Deduction for LIC, PF etc. | 80C | 123 | `[S 2026-12-23: ClearTax]` |
-| Penalty / fee for tax audit default | 271B | 428(c) | `[S 2026-12-23: Taxguru]` |
+| Penalty / fee for tax audit default | 271B | 428(c) or 446 | `[S 2026-12-23: Taxguru]` two articles cite different sections; confirm |
+| Revised return | 139(5) | 263(5) | `[S 2026-12-23: Taxguru]` |
+| Updated return | 139(8A) | 263(6) | `[S 2026-12-23: Taxguru]` |
+| Reassessment notice | 148 | 280 | `[S 2026-12-23: Taxguru]` |
 | Reading old "previous year" references | n/a | 536(3) | `[V 2026-12-23: transition FAQ]` |
 | Savings / continuation of old-law proceedings | n/a | 536(2) | `[V 2026-12-23: transition FAQ]` |
 
-Not yet mapped here (check before quoting): TDS and TCS sections (reported to be consolidated in the 2025 Act), 269SS, 269ST, 269T, 92E (transfer pricing report), 115BAA, 115BAC, 143, 148, 234A/B/C, 145A.
+Not yet mapped here (check before quoting): TDS and TCS sections (reported to be consolidated in the 2025 Act), 269SS, 269ST, 269T, 92E (transfer pricing report), 115BAA, 115BAC, 143, 234A/B/C, 234F, 87A, 145A.

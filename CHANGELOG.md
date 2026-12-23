@@ -2,6 +2,14 @@
 
 Each weekly update adds a dated section at the top, with a citation for every change. Older sections stay as a record of what changed and when.
 
+## 2026-12-23: income tax return filing and a due-date correction
+
+- Added `references/income-tax-return-filing.md`, `checklists/itr-filing-checklist.md` and `scripts/slab_tax.py` (with 13 tests) for income tax return preparation under both Acts.
+- **Correction:** the FY 2025-26 (AY 2026-27) tax audit report due date was extended from 30 September 2026 to 21 October 2026, and the return due date for audited persons from 31 October 2026 to 21 November 2026. Source: CBDT Circular No. 07/2026, F. No. 225/128/2026/ITA-II, 28 September 2026 (incometax.gov.in). The initial content had 30 September 2026 from the transition FAQ, which predates the circular.
+- **Correction:** the 2025 Act section for the tax audit default fee is now marked as disputed between section 428(c) and section 446 (two Taxguru articles differ).
+- Recorded from secondary sources only: AY 2026-27 due dates of 31 July (ITR-1/2) and 31 August (non-audit business, Finance Act 2026); revised return window to 31 March 2027; updated return 48 months; new regime slabs unchanged for FY 2026-27; sections 263(5), 263(6) and 280 of the 2025 Act.
+- SKILL.md: new routing row for income tax returns and a "prepare, don't file" guardrail. README: layout, script example, "no filing" disclaimer and a short list of similar public projects.
+
 ## 2026-12-23: initial content
 
 - Added the `indian-ca` skill (router `SKILL.md`), 11 reference files, 4 checklists, 3 templates and 3 calculation scripts with tests.

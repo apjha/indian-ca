@@ -1,6 +1,6 @@
 # indian-ca
 
-A Claude skill and reference library for Indian Chartered Accountant work: company statutory audit, CARO 2020, tax audit under both Income-tax Acts, financial and internal audits, GST annual returns, LLP and company law compliance, SEBI LODR, NFRA and ICAI ethics.
+A Claude skill and reference library for Indian Chartered Accountant work: company statutory audit, CARO 2020, tax audit and income tax return preparation under both Income-tax Acts, financial and internal audits, GST annual returns, LLP and company law compliance, SEBI LODR, NFRA and ICAI ethics.
 
 The skill helps a professional draft working papers, checklists, letters and report formats, run exact calculations, and find which law, section, form or date applies to an engagement. It drafts and flags issues. It does not sign, attest or give audit opinions.
 
@@ -22,15 +22,16 @@ indian-ca/
 │       │   ├── standards-on-auditing.md      SAs, SREs, SAEs, SRSs, SIAs, SQMs
 │       │   ├── accounting-standards.md       Ind AS and AS applicability
 │       │   ├── income-tax-tax-audit.md       44AB (1961 Act) and section 63 (2025 Act)
+│       │   ├── income-tax-return-filing.md   ITR due dates, forms, rates, reconciliations
 │       │   ├── income-tax-concordance.md     1961 to 2025 section mapping
 │       │   ├── gst.md
 │       │   ├── llp.md
 │       │   ├── sebi-lodr.md
 │       │   ├── nfra.md
 │       │   └── icai-code-of-ethics.md
-│       ├── checklists/                Audit programme, CARO and tax audit clause maps, GST checklist
+│       ├── checklists/                Audit programme, CARO and tax audit clause maps, ITR filing, GST checklist
 │       ├── templates/                 Engagement letter, representation letter, auditor's report outline
-│       └── scripts/                   materiality.py, sampling.py, ageing.py (+ tests)
+│       └── scripts/                   materiality.py, sampling.py, ageing.py, slab_tax.py (+ tests)
 └── update/
     └── weekly-update-prompt.md        Prompt for the weekly reference update run
 ```
@@ -87,6 +88,7 @@ python3 materiality.py --benchmark profit-before-tax --amount 48500000 --percent
 python3 sampling.py size --book-value 5200000 --tolerable 1500000 --confidence 95
 python3 sampling.py select --csv population.csv --tolerable 1500000 --confidence 95 --seed 2026
 python3 ageing.py --csv debtors.csv --as-of 2026-03-31 --overdue-days 45
+python3 slab_tax.py --income 1275000 --year 2025-26 --regime new
 cd .. && python3 -m unittest discover -s scripts/tests    # run the tests
 ```
 
@@ -112,10 +114,15 @@ Laws, forms and due dates change often. A scheduled run follows `update/weekly-u
 
 Even after a weekly update, the reference files can be up to a week behind, so the skill still checks due dates and extensions live when it runs.
 
+## Similar open-source projects
+
+Other public GitHub projects cover parts of this ground, mostly ITR preparation for individuals (for example karanb192/itr-wala, NidheeshJain/itr-prep-skill), tax audit working papers (Wadhawnaiya/tax-audit-skill) and broader CA skill packs (amit-voais/fortax-skills). This repository does not include code from them. Check each project's licence before reusing anything.
+
 ## Disclaimer
 
 - **Not professional advice.** This repository is for general information and to help qualified professionals prepare their own work. It is not legal, tax, accounting or audit advice, and the author is not offering professional services through it.
 - **Not a substitute for a Chartered Accountant.** Audit, tax audit, certification and attest work in India must be performed and signed by a practising Chartered Accountant (or, where the law allows, another authorised professional) who exercises their own professional judgment and takes responsibility for it.
+- **No filing.** The skill prepares computations and returns; it does not file returns or forms, log in to government portals, or handle passwords or OTPs. Filing and e-verification are for the taxpayer or their authorised representative.
 - **No attestation.** Nothing produced with this skill is an audit report, certificate or opinion. The skill does not sign documents or generate UDINs, and its drafts must be reviewed, changed as needed and signed by the responsible professional.
 - **May be out of date or wrong.** Indian laws, rules, standards, forms, thresholds and due dates change frequently, sometimes with retrospective effect. The material here may be incomplete, out of date or incorrect, and much of it has not yet been checked against official sources (see the status tags).
 - **Verify before relying.** Always confirm against the current Acts, rules, notifications, circulars and ICAI pronouncements on the official websites before relying on anything here.

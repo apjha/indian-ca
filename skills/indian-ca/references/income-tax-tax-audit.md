@@ -10,7 +10,7 @@ As of 2026-12-23. Tags are defined in `sources-and-verification.md`.
 
 | Year under audit | Act | Section | Rule | Form | Due date (normal case) |
 |---|---|---|---|---|---|
-| FY 2025-26 (AY 2026-27) | 1961 | 44AB | 6G, Income-tax Rules 1962 | 3CA or 3CB, with 3CD | 30 Sept 2026; 31 Oct 2026 where the return is due 30 Nov (transfer pricing) `[V 2026-12-23: FAQ Q3.25, Q4.32]` |
+| FY 2025-26 (AY 2026-27) | 1961 | 44AB | 6G, Income-tax Rules 1962 | 3CA or 3CB, with 3CD | **21 Oct 2026**, extended from 30 Sept 2026 by CBDT Circular No. 07/2026 (28 Sept 2026); the return for these cases is due 21 Nov 2026 `[V 2026-12-23: Circular 07/2026, incometax.gov.in]`. Transfer pricing cases: report due one month before the return due date of 30 Nov 2026 `[V 2026-12-23: FAQ Q3.25]`; check for any extension |
 | Tax Year 2026-27 | 2025 | 63 | 47, Income-tax Rules 2026 `[S 2026-12-23: Taxguru]` | 26 `[V 2026-12-23: FAQ Q4.33]` | 30 Sept 2027 `[V 2026-12-23: FAQ Q4.34]` (one month before the return due date under section 263(1) `[S]`) |
 
 Always check the due date live; CBDT often extends it.
@@ -39,7 +39,7 @@ Confirm the form text and its notification at incometaxindia.gov.in before prepa
 ## Penalty for not getting accounts audited or not furnishing the report
 
 - 1961 Act, section 271B: 0.5% of turnover or gross receipts, up to ₹1,50,000. `[U]`
-- 2025 Act, section 428(c): fixed fee reported as ₹75,000 for delay up to one month and ₹1,50,000 beyond. `[S 2026-12-23: Taxguru]` Confirm in the bare Act.
+- 2025 Act: a graded fee of ₹75,000 or ₹1,50,000 depending on the delay, introduced by the Finance Act, 2026 from 1 April 2026. Secondary sources disagree on the section: one Taxguru article cites section 428(c), another cites section 446. `[S 2026-12-23: Taxguru, two articles]` Confirm the section and the slabs in the bare Act before quoting.
 
 ## ICAI limit on tax audits
 
