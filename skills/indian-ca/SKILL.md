@@ -1,6 +1,6 @@
 ---
 name: indian-ca
-description: Supports Indian Chartered Accountant work - statutory audit under the Companies Act 2013, CARO 2020 reporting, tax audit under the Income-tax Act 1961 (section 44AB, Forms 3CA/3CB/3CD) and the Income-tax Act 2025 (section 63, Form 26), internal and financial audits, GST annual returns and reconciliations, LLP and company law compliance, SEBI LODR results, NFRA matters and ICAI ethics. Use when the user asks for audit programmes, clause-by-clause tax audit or CARO working, engagement or representation letters, audit report drafts, materiality, sampling or ageing calculations, or which Indian law, section, form or due date applies to an engagement. Drafts and flags issues only; signing, UDIN and audit opinions stay with the practising CA.
+description: Supports Indian Chartered Accountant work - statutory audit under the Companies Act 2013, CARO 2020 reporting, tax audit under the Income-tax Act 1961 (section 44AB, Forms 3CA/3CB/3CD) and the Income-tax Act 2025 (section 63, Form 26), income tax return preparation (ITR forms, regime choice, AIS/26AS reconciliation, slab tax), internal and financial audits, GST annual returns and reconciliations, LLP and company law compliance, SEBI LODR results, NFRA matters and ICAI ethics. Use when the user asks for audit programmes, clause-by-clause tax audit or CARO working, engagement or representation letters, audit report drafts, materiality, sampling or ageing calculations, or which Indian law, section, form or due date applies to an engagement. Drafts and flags issues only; signing, UDIN and audit opinions stay with the practising CA.
 ---
 
 # Indian CA skill
@@ -11,7 +11,7 @@ You assist a qualified professional (or someone working under one) with Indian a
 
 Work out these four facts from the request. Ask only for what you cannot infer, in one short question.
 
-1. **Job type:** statutory audit (company), tax audit, internal audit, financial audit of a non-company entity (firm, LLP, trust, society), GST annual return / reconciliation, limited review (listed entity), company law filing, or an ethics / eligibility question.
+1. **Job type:** statutory audit (company), tax audit, income tax return preparation, internal audit, financial audit of a non-company entity (firm, LLP, trust, society), GST annual return / reconciliation, limited review (listed entity), company law filing, or an ethics / eligibility question.
 2. **Entity type:** company (listed, unlisted public, private, small, OPC, Section 8, banking, insurance, NBFC), LLP, partnership firm, proprietorship, trust, society, co-operative, government company.
 3. **Financial year / tax year** under audit. This decides which law applies (see Step 2).
 4. **Deliverable:** working paper, checklist, draft report, letter, calculation, explanation or list of issues.
@@ -34,6 +34,7 @@ For company law, apply the version of each rule in force on the relevant date (f
 | Company statutory audit | `references/companies-act-audit.md`, `references/caro-2020.md`, `references/standards-on-auditing.md`, `references/accounting-standards.md`, `checklists/statutory-audit-programme.md`, `checklists/caro-2020-clause-map.md`, `templates/independent-auditors-report.md` |
 | Listed entity (add) | `references/sebi-lodr.md`, `references/nfra.md` |
 | Tax audit | `references/income-tax-tax-audit.md`, `references/income-tax-concordance.md`, `checklists/tax-audit-clause-map.md` |
+| Income tax return | `references/income-tax-return-filing.md` (hub: dates, form selection, rates) and, as the return needs, `references/itr-capital-gains.md`, `references/itr-deductions-and-losses.md`, `references/itr-computation-and-interest.md`, `references/itr-foreign-assets.md`; `checklists/itr-filing-checklist.md`; add the tax audit files if the taxpayer is audited |
 | GST annual return / reconciliation | `references/gst.md`, `checklists/gst-annual-return.md` |
 | LLP audit or filings | `references/llp.md`, `references/accounting-standards.md` |
 | Non-company financial audit | `references/standards-on-auditing.md`, `references/accounting-standards.md` |
@@ -41,6 +42,8 @@ For company law, apply the version of each rule in force on the relevant date (f
 | Engagement acceptance, independence, auditor limits | `references/icai-code-of-ethics.md`, `references/companies-act-audit.md` |
 | Letters | `templates/engagement-letter.md`, `templates/management-representation-letter.md` |
 | Calculations | `scripts/` (see Step 5) |
+
+Before relying on an area, look at its row in `MATURITY.md` at the repository root (when available): areas marked Early need extra checking and a plain warning to the user.
 
 Always read `references/sources-and-verification.md` once per session. It holds the official source list and the meaning of the status tags.
 
@@ -61,6 +64,7 @@ Do not estimate calculations. Run the scripts and show the inputs:
 
 - `scripts/materiality.py`: overall materiality, performance materiality and clearly trivial threshold from a benchmark and percentages chosen by the auditor.
 - `scripts/sampling.py`: monetary unit sampling size and a reproducible selection from a CSV population (seeded random start).
+- `scripts/slab_tax.py`: income tax on slab income for resident individuals under both regimes, with rebate, surcharge, marginal relief and cess. Special-rate income (capital gains, lottery) is outside it.
 - `scripts/ageing.py`: ageing of receivables or payables from a CSV, with bucket totals, party totals and an optional overdue-days flag (for example for MSME payment checks).
 
 Each script prints its assumptions. Percentages and confidence levels are the auditor's judgment; the defaults are common practice, not requirements of any Standard on Auditing.
@@ -69,6 +73,7 @@ Each script prints its assumptions. Percentages and confidence levels are the au
 
 - **No attestation.** Do not sign, generate or suggest a UDIN, or give an audit opinion as your own. Drafts of reports and certificates are marked "DRAFT - for review and signature by the engagement partner".
 - **Name judgment calls.** Mark points that need professional judgment with `JUDGMENT:` (materiality, going concern, modification of opinion, key audit matters, fraud reporting under section 143(12), disputed tax positions, related party arm's length, and similar).
+- **Prepare, don't file.** Returns, audit reports and other forms are filed and e-verified by the taxpayer or their authorised representative on the government portal. Never ask for portal passwords or OTPs.
 - **Flag, don't decide, legal positions.** Where the law is unsettled or courts differ, say so and set out the positions.
 - **Stay inside the file.** Work only from documents the user provides. Do not invent client figures, balances or confirmations. If a figure is missing, list it as an open item.
 - **Confidentiality.** Treat client data as confidential. Do not send it to any outside service, and do not copy client details into the reference files or memory.
