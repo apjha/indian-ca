@@ -14,9 +14,11 @@ As of 2026-12-23. Authority: CGST Act 2017 and CGST Rules 2017 on cbic-gst.gov.i
 |---|---|---|
 | GSTR-9 | Regular taxpayers with aggregate turnover above ₹2 crore (optional at or below ₹2 crore) | `[S 2026-12-23: CAclubindia]` |
 | GSTR-9C | Taxpayers with aggregate turnover above ₹5 crore, filed with GSTR-9 | `[S 2026-12-23: CAclubindia]` |
-| Due date | 31 December 2026 (section 44 and rule 80), unless extended | `[S 2026-12-23: CAclubindia]` check live |
+| Due date | 31 December 2026 (31 December after the end of the year, unless extended by notification). No extension for FY 2025-26 found on 2026-12-28 | `[V 2026-12-28: GSTN GSTR-9 FAQ, tutorial.gst.gov.in]` check live |
 
-CBIC Circular No. 246/03/2025-GST concerns late fee where GSTR-9 and GSTR-9C are treated together. `[S 2026-12-23: CAclubindia]` Confirm text on cbic-gst.gov.in.
+CBIC Circular No. 246/03/2025-GST (30 January 2025) clarifies that the late fee under section 47(2) applies to the complete annual return (GSTR-9 with GSTR-9C where required): no separate fee for a late GSTR-9C; the fee runs from the GSTR-9 due date until the complete return is filed. `[V 2026-12-28: Circular 246/03/2025-GST, cbic-gst.gov.in]`
+
+The GSTN FAQ on GSTR-9 still describes CA or CMA audit of accounts for GSTR-9C filers; that wording predates the 2021 change, so self-certification stays `[S]` until confirmed in the current rule 80.
 
 The notifications that set the ₹2 crore exemption and the ₹5 crore 9C threshold are issued each year: find and cite them before quoting.
 

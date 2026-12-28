@@ -2,6 +2,27 @@
 
 Each weekly update adds a dated section at the top, with a citation for every change. Older sections stay as a record of what changed and when.
 
+## 2026-12-28: weekly reference update
+
+Run in a task thread because the scheduled run could not push to the repository.
+
+Changes:
+- `income-tax-tax-audit.md`, `income-tax-concordance.md`: the 2025 Act fee for failing to get accounts audited and furnish the section 63 report is section 428(c): ₹75,000 for a delay up to one month, ₹1,50,000 after that. Source: section 428 text, Income Tax Department (incometaxindia.gov.in/w/section-428-6), read 2026-12-28. This corrects the earlier note that sources disagreed between 428(c) and 446; section 446 is the crypto-asset statement penalty.
+- `income-tax-tax-audit.md`: section 271B (1961 Act) penalty confirmed: 0.5% of turnover or gross receipts, up to ₹1,50,000, none with reasonable cause. Source: Income Tax Department FAQ on the section 44AB penalty (incometaxindia.gov.in), read 2026-12-28.
+- `gst.md`: CBIC Circular No. 246/03/2025-GST dated 30 January 2025 confirmed and summarised (one late fee for the complete annual return). Source: cbic-gst.gov.in/pdf/cir-cgst-246-03-2025.pdf.
+- `gst.md`: GSTR-9 due date rule (31 December after the year, unless extended) confirmed; no extension for FY 2025-26 found. Source: GSTN GSTR-9 FAQ (tutorial.gst.gov.in).
+- `nfra.md`: Form NFRA-2 due date of 30 November 2025 for the 2025 return. Source: NFRA filing alert, nfra.gov.in, published 12 September 2025.
+
+Checked, no change needed in the reference files:
+- CBDT notifications of December 2026 (Nos. 162, 165, 166, 167): removal-of-difficulties order on residence certificates (Form 10F), rescission of S.O. 96(E) of 2009, a Form 180A corrigendum, and new Forms 173C and 173D for foreign companies and specified data centres. None touch tax audit, return due dates or the forms in this skill.
+- e-filing portal latest news to 16 December 2026: no due-date extension.
+
+Leads not confirmed (official document not read):
+- MCA extension of AOC-4 to 31 December 2026 and MGT-7 / MGT-7A to 31 January 2027 for FY 2025-26 (reported by Taxguru and others; mca.gov.in could not be reached). Outside the current reference files.
+- Reports that revised Standards on Auditing, including SA 600, may be notified soon (CAalley). No notification found.
+
+Not checked: the full text of section 263 of the 2025 Act (the amended Act PDF could not be fetched), MCA pages, and the ICAI announcements page.
+
 ## 2026-12-23: income tax return filing, maturity index and due-date corrections
 
 - Added income tax return preparation: hub `references/income-tax-return-filing.md` plus `itr-capital-gains.md`, `itr-deductions-and-losses.md`, `itr-computation-and-interest.md`, `itr-foreign-assets.md`; `checklists/itr-filing-checklist.md`; `scripts/slab_tax.py` (13 tests).

@@ -19,7 +19,7 @@ As of 2026-12-23. Only mappings checked at least against a secondary source are 
 | Income from other sources | 56 | 92 | `[S 2026-12-23: ClearTax]` |
 | Return of income | 139 | 263 | `[S 2026-12-23: ClearTax]` |
 | Deduction for LIC, PF etc. | 80C | 123 | `[S 2026-12-23: ClearTax]` |
-| Penalty / fee for tax audit default | 271B | 428(c) or 446 | `[S 2026-12-23: Taxguru]` two articles cite different sections; confirm |
+| Penalty / fee for tax audit default | 271B | 428(c) | `[V 2026-12-28: section 428 text, incometaxindia.gov.in]` |
 | Revised return | 139(5) | 263(5) | `[S 2026-12-23: Taxguru]` |
 | Updated return | 139(8A) | 263(6) | `[S 2026-12-23: Taxguru]` |
 | Reassessment notice | 148 | 280 | `[S 2026-12-23: Taxguru]` |
