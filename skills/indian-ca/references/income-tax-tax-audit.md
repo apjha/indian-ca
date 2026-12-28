@@ -38,8 +38,8 @@ Confirm the form text and its notification at incometaxindia.gov.in before prepa
 
 ## Penalty for not getting accounts audited or not furnishing the report
 
-- 1961 Act, section 271B: 0.5% of turnover or gross receipts, up to ₹1,50,000. `[U]`
-- 2025 Act: a graded fee of ₹75,000 or ₹1,50,000 depending on the delay, introduced by the Finance Act, 2026 from 1 April 2026. Secondary sources disagree on the section: one Taxguru article cites section 428(c), another cites section 446. `[S 2026-12-23: Taxguru, two articles]` Confirm the section and the slabs in the bare Act before quoting.
+- 1961 Act, section 271B: penalty of 0.5% of turnover or gross receipts, up to ₹1,50,000, imposed by the Assessing Officer; none if there was reasonable cause. `[V 2026-12-28: Income Tax Department FAQ on section 44AB penalty, incometaxindia.gov.in]`
+- 2025 Act, section 428(c): a fee for failing to get accounts audited for a tax year and furnish the section 63 report, of ₹75,000 for a delay up to one month and ₹1,50,000 thereafter. `[V 2026-12-28: section 428 text, incometaxindia.gov.in]` (Section 446 is the crypto-asset statement penalty, not this fee; an earlier secondary source that cited it was wrong.)
 
 ## ICAI limit on tax audits
 

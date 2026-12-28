@@ -15,7 +15,7 @@ The 2019 amendment (5 September 2019) added an explanation on "banking company" 
 ## Filings by auditors `[U]`
 
 - **Form NFRA-1:** particulars of auditors of entities under Rule 3, filed by the entity.
-- **Form NFRA-2:** annual return by auditors of such entities. Confirm the due date and any extension on nfra.gov.in.
+- **Form NFRA-2:** annual return by auditors of such entities. NFRA's filing alert for the 2025 return gave 30 November 2025 as the due date. `[V 2026-12-28: NFRA alert published 12 Sept 2025, nfra.gov.in]` Confirm the financial year covered and any extension for each year.
 
 ## Standards and oversight
 
